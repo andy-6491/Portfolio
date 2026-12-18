@@ -1,10 +1,17 @@
 # Mechanical Engineering Portfolio
 Profile
 ## Work Experiences 
+
+## Projects
+<img align="right" width="280" src="assets/img/Realtruck.jpg" alt="RealTruck work experience">
+
 Engineering Technician @ RealTruck (August 2023 - July 2024)
+
 * **Quality Control:** Checked production parts and prototypes for defects, fitment issues, and accurate measurements against spec.
 * **Technical Documentation:** Logged test results, measurements, and revision notes so the team could track issues and design changes.
-## Projects
+
+<br clear="right"/>
+
 ## Automated Gluing Workcell (Senior Capstone Proposal)
 
 Working with a team to propose an automated gluing workcell for an industry sponsor, designed to replace a manual bonding step with a faster, more consistent process. 
@@ -25,16 +32,7 @@ Built a backyard patio and storage shed from the ground up. Beyond getting hands
 <img src="assets/img/Shed1.jpg" style="width: 300px; height: 300px; object-fit: cover;" alt="Cropped photo">
 
 
-## Work Experiences
 
-<div style="display: flex; align-items: center; gap: 24px; flex-wrap: wrap;">
-  <div style="flex: 1 1 300px;">
-    <p style="margin-top: 0;">Engineering Technician @ RealTruck (August 2023 - July 2024)</p>
-    <ul>
-      <li><strong>Quality Control:</strong> Checked production parts and prototypes for defects, fitment issues, and accurate measurements against spec.</li>
-      <li><strong>Technical Documentation:</strong> Logged test results, measurements, and revision notes so the team could track issues and design changes.</li>
-    </ul>
-  </div>
-  <img src="assets/img/your-image.jpg" style="width: 280px; max-width: 100%; height: auto; border-radius: 8px;" alt="RealTruck work experience">
-</div>
+
+
 
