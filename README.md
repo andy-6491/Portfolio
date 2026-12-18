@@ -3,7 +3,7 @@ Profile
 ## Work Experiences 
 
 ## Projects
-<img align="right" width="280" src="assets/img/Realtruck.jpg" alt="RealTruck work experience">
+<img align="right" width="280" src="assets/img/Realtruck(2).jpg" alt="RealTruck work experience">
 
 Engineering Technician @ RealTruck (August 2023 - July 2024)
 
