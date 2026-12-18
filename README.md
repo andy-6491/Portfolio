@@ -11,6 +11,7 @@ Engineering Technician @ RealTruck (August 2023 - July 2024)
 
 <br clear="right"/>
 
+## Projects
 ### Automated Gluing Workcell (Senior Capstone Proposal)
 
 Working with a team to propose an automated gluing workcell for an industry sponsor, replacing a manual bonding step with a faster, more consistent process.
