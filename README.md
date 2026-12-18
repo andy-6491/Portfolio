@@ -19,7 +19,6 @@ Working with a team to propose an automated gluing workcell for an industry spon
 * **System Selection:** Compared adhesive dispensing, curing, and part-handling options to balance cycle time, footprint, reliability, and cost.
 * **CAD & Simulation:** Built a 3D workcell layout in Autodesk Inventor and modeled process flow in Autodesk FlexSim to check spacing, throughput, and bottlenecks.
 
-Patio and Shed Construction
 ## Patio & Shed Construction
 
 Built a backyard patio and storage shed from the ground up. Beyond getting hands-on with framing and power tools, it was solid practice in working through real-world build issues—uneven ground, imperfect lumber, and keeping everything square so panels, trim, and doors actually lined up.
