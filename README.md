@@ -1,5 +1,5 @@
 # Mechanical Engineering Portfolio
-Profile
+
 ## Work Experiences
 
 <img align="right" width="280" src="assets/img/RealTruck.jpg" alt="RealTruck work experience">
