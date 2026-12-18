@@ -1,9 +1,8 @@
 # Mechanical Engineering Portfolio
 Profile
-## Work Experiences 
+## Work Experiences
 
-## Projects
-<img align="right" width="280" src="assets/img/Realtruck(2).jpg" alt="RealTruck work experience">
+<img align="right" width="280" src="assets/img/RealTruck.jpg" alt="RealTruck work experience">
 
 Engineering Technician @ RealTruck (August 2023 - July 2024)
 
@@ -12,14 +11,12 @@ Engineering Technician @ RealTruck (August 2023 - July 2024)
 
 <br clear="right"/>
 
-## Automated Gluing Workcell (Senior Capstone Proposal)
+### Automated Gluing Workcell (Senior Capstone Proposal)
 
-Working with a team to propose an automated gluing workcell for an industry sponsor, designed to replace a manual bonding step with a faster, more consistent process. 
+Working with a team to propose an automated gluing workcell for an industry sponsor, replacing a manual bonding step with a faster, more consistent process.
 
-### What I Worked On
-* **Process Selection:** Compared different adhesive dispensing, curing, and part-handling approaches to improve repeatability and cut down on mess and cycle time.
-* **CAD & Simulation:** Built a 3D workcell layout in Autodesk Inventor and modeled the process flow in Autodesk FlexSim to check spacing, test throughput, and spot bottlenecks early.
-* **Design Trade-Offs:** Weighed cycle time, footprint, reliability, and cost to put together a realistic proposal for the sponsor.
+* **System Selection:** Compared adhesive dispensing, curing, and part-handling options to balance cycle time, footprint, reliability, and cost.
+* **CAD & Simulation:** Built a 3D workcell layout in Autodesk Inventor and modeled process flow in Autodesk FlexSim to check spacing, throughput, and bottlenecks.
 
 Patio and Shed Construction
 ## Patio & Shed Construction
