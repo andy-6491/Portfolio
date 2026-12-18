@@ -2,14 +2,17 @@
 Profile
 ## Work Experiences 
 Engineering Technician @ RealTruck (August 2023 - July 2024)
-- Performed Quality Control to ensure parts
+* **Quality Control:** Checked production parts and prototypes for defects, fitment issues, and accurate measurements against spec.
+* **Technical Documentation:** Logged test results, measurements, and revision notes so the team could track issues and design changes.
 ## Projects
-### Current Project 1 - Capstone: Automated Gluing Process Proposal
-<div style="display: flex; gap: 12px; flex-wrap: wrap;">
-  <img src="assets/img/V1.jpg" style="width: 30%; height: 200px; object-fit: cover;" alt="Photo 1">
-  <img src="assets/img/V2.webp" style="width: 30%; height: 200px; object-fit: cover;" alt="Photo 2">
-  <img src="assets/img/V3.webp" style="width: 30%; height: 200px; object-fit: cover;" alt="Photo 3">
-</div>
+## Automated Gluing Workcell (Senior Capstone Proposal)
+
+Working with a team to propose an automated gluing workcell for an industry sponsor, designed to replace a manual bonding step with a faster, more consistent process. 
+
+### What I Worked On
+* **Process Selection:** Compared different adhesive dispensing, curing, and part-handling approaches to improve repeatability and cut down on mess and cycle time.
+* **CAD & Simulation:** Built a 3D workcell layout in Autodesk Inventor and modeled the process flow in Autodesk FlexSim to check spacing, test throughput, and spot bottlenecks early.
+* **Design Trade-Offs:** Weighed cycle time, footprint, reliability, and cost to put together a realistic proposal for the sponsor.
 
 Patio and Shed Construction 
 ![Shed](/assets/img/Shed2.jpg)
