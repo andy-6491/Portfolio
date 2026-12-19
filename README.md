@@ -41,7 +41,7 @@ Engineering Technician @ RealTruck (August 2023 - July 2024)
   <tr>
     <td width="45%" valign="top">
       <p><strong>Objectives</strong><br>
-      What target distance, accuracy, or size/material constraints did the catapult need to meet?</p>
+      Engineering course project that required the design and testing of a functional catapult under constraints</p>
       <p><strong>Outcomes & Contributions</strong></p>
       <ul>
         <li>What you designed, built, or tested (e.g., frame assembly, launch arm, tension mechanism).</li>
