@@ -52,8 +52,9 @@ Engineering Technician @ RealTruck (August 2023 - July 2024)
     </td>
     <td width="55%" valign="top" align="center">
       <img src="assets/img/catapult.jpg" width="100%" alt="Catapult construction">
+      <br><br>
+      <iframe width="260" height="460" src="https://www.youtube.com/embed/2w1omDPWoAU" title="Catapult video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </td>
-    <iframe width="100%" height="315" src="https://youtube.com/shorts/2w1omDPWoAU" frameborder="0" allowfullscreen></iframe>
   </tr>
 </table>
 
