@@ -51,7 +51,7 @@ Engineering Technician @ RealTruck (August 2023 - July 2024)
       Tools, materials, CAD, or calculations you used (e.g., projectile motion, woodworking, prototyping).</p>
     </td>
     <td width="55%" valign="top" align="center">
-      <img src="assets/img/2990.jpg" width="100%" alt="Catapult construction">
+      <img src="assets/img/2990.jpg" width="80%" alt="Catapult construction">
       <br><br>
       <iframe width="260" height="460" src="https://www.youtube.com/embed/2w1omDPWoAU" title="Catapult video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </td>
