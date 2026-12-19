@@ -4,25 +4,79 @@
 <img align="right" width="280" src="assets/img/RealTruck.jpg" alt="RealTruck work experience">
 
 Engineering Technician @ RealTruck (August 2023 - July 2024)
-* **Quality Control:** Checked production parts and prototypes for defects, fitment issues, and accurate measurements against spec.
-* **Technical Documentation:** Logged test results, measurements, and revision notes so the team could track issues and design changes.
+- **Quality Control:** Checked production parts and prototypes for defects, fitment issues, and accurate measurements against spec.
+- **Technical Documentation:** Logged test results, measurements, and revision notes so the team could track issues and design changes.
+
 <br clear="right"/>
 
 ## Projects
+
 ### Automated Gluing Workcell (Senior Capstone Proposal)
-Working with a team to propose an automated gluing workcell for an industry sponsor, replacing a manual bonding step with a faster, more consistent process.
-* **System Selection:** Compared adhesive dispensing, curing, and part-handling options to balance cycle time, footprint, reliability, and cost.
-* **CAD & Simulation:** Built a 3D workcell layout in Autodesk Inventor and modeled process flow in Autodesk FlexSim to check spacing, throughput, and bottlenecks.
+*Proposing an automated workcell for an industry sponsor to replace a manual bonding step with a faster, more consistent process.*
 
-## Patio & Shed Construction
-Built a backyard patio and storage shed from the ground up. Beyond getting hands-on with framing and power tools, it was solid practice in working through real-world build issues—uneven ground, imperfect lumber, and keeping everything square so panels, trim, and doors actually lined up.
-* **Planning & Materials:** Laid out the dimensions, mapped out the framing, and put together the lumber and hardware list before making cuts.
-* **Site Prep & Patio:** Leveled and compacted the ground to build a flat, stable base that drains away from the structure.
-* **Framing & Assembly:** Cut and framed the shed floor, walls, and roof, checking level and square at each step so the structure stayed rigid and weather-tight.
-<img src="assets/img/Shed1.jpg" style="width: 300px; height: 300px; object-fit: cover;" alt="Cropped photo">
+<table>
+  <tr>
+    <td width="45%" valign="top">
+      <p><strong>Objectives</strong><br>
+      Replace a manual adhesive application process with a repeatable automated setup that reduces mess and improves cycle time.</p>
+      <p><strong>Outcomes & Contributions</strong></p>
+      <ul>
+        <li>Compared adhesive dispensing, curing, and part-handling setups across cycle time, footprint, reliability, and cost.</li>
+        <li>Modeled the 3D workcell layout and simulated process flow to check spacing, verify throughput, and catch bottlenecks early.</li>
+      </ul>
+      <p><strong>Technical Details & Skills</strong><br>
+      Autodesk Inventor (3D CAD layout), Autodesk FlexSim (process simulation), system trade-off analysis.</p>
+    </td>
+    <td width="55%" valign="top" align="center">
+      <!-- Swap this line for an <img> tag once you confirm what is NDA-safe to show -->
+      <p><em>Visuals omitted pending sponsor NDA clearance.</em></p>
+    </td>
+  </tr>
+</table>
 
+### Catapult Construction
+*Add a 1-sentence "What is it?" summary of your catapult build here.*
 
+<table>
+  <tr>
+    <td width="45%" valign="top">
+      <p><strong>Objectives</strong><br>
+      What target distance, accuracy, or size/material constraints did the catapult need to meet?</p>
+      <p><strong>Outcomes & Contributions</strong></p>
+      <ul>
+        <li>What you designed, built, or tested (e.g., frame assembly, launch arm, tension mechanism).</li>
+        <li>Final result (e.g., max range, repeatability, or adjustments you made during testing).</li>
+      </ul>
+      <p><strong>Technical Details & Skills</strong><br>
+      Tools, materials, CAD, or calculations you used (e.g., projectile motion, woodworking, prototyping).</p>
+    </td>
+    <td width="55%" valign="top" align="center">
+      <img src="assets/img/catapult.jpg" width="100%" alt="Catapult construction">
+    </td>
+  </tr>
+</table>
 
+### Patio & Shed Construction
+*Built a backyard patio and storage shed from the ground up, working through uneven ground, imperfect lumber, and real-world tolerances.*
 
-
-
+<table>
+  <tr>
+    <td width="45%" valign="top">
+      <p><strong>Objectives</strong><br>
+      Construct a rigid, square, and weather-tight storage shed.</p>
+      <p><strong>Outcomes & Contributions</strong></p>
+      <ul>
+        <li>Laid out dimensions, mapped the framing, and compiled the lumber and hardware list before making cuts.</li>
+        <li>Leveled and compacted the ground for drainage, then cut and framed the floor, walls, and roof so panels, trim, and doors lined up cleanly.</li>
+      </ul>
+      <p><strong>Technical Details & Skills</strong><br>
+      Structural framing, site grading & leveling, power tools, layout & real-world tolerances.</p>
+    </td>
+    <td width="55%" valign="top" align="center">
+      <img src="assets/img/Shed1.jpg" width="100%" alt="Patio and shed construction">
+      <!-- To stack a second photo underneath, uncomment the lines below: -->
+      <!-- <br><br> -->
+      <!-- <img src="assets/img/Shed2.jpeg" width="100%" alt="Finished shed"> -->
+    </td>
+  </tr>
+</table>
