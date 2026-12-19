@@ -35,13 +35,13 @@ Engineering Technician @ RealTruck (August 2023 - July 2024)
 </table>
 
 ### Catapult Construction
-*Add a 1-sentence "What is it?" summary of your catapult build here.*
+*Engineering course project that required the design and testing of a functional catapult under constraints*
 
 <table>
   <tr>
     <td width="45%" valign="top">
       <p><strong>Objectives</strong><br>
-      Engineering course project that required the design and testing of a functional catapult under constraints</p>
+      Collaborated with a team of 5 to fabricate a wooden model, document the process, and optimize performance</p>
       <p><strong>Outcomes & Contributions</strong></p>
       <ul>
         <li>What you designed, built, or tested (e.g., frame assembly, launch arm, tension mechanism).</li>
