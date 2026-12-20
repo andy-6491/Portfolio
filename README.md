@@ -36,6 +36,7 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
 
 ### Catapult Construction
 *Worked with a 5-person team to design, build, and test a wooden catapult for an engineering course project.*
+
 <table>
   <tr>
     <td width="45%" valign="top">
@@ -75,10 +76,14 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
       Structural framing, site grading & leveling, power tools, layout & real-world tolerances.</p>
     </td>
     <td width="55%" valign="top" align="center">
-      <img src="assets/img/Shed1.jpg" width="100%" alt="Patio and shed construction">
-      <!-- To stack a second photo underneath, uncomment the lines below: -->
-      <!-- <br><br> -->
-      <!-- <img src="assets/img/Shed2.jpeg" width="100%" alt="Finished shed"> -->
+      <p>
+        <img src="assets/img/Patio.jpg" width="100%" alt="Patio construction"><br>
+        <strong>Patio</strong>
+      </p>
+      <p>
+        <img src="assets/img/Shed1.jpg" width="100%" alt="Shed construction"><br>
+        <strong>Shed</strong>
+      </p>
     </td>
   </tr>
 </table>
