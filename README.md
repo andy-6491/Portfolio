@@ -5,7 +5,7 @@
 
 Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
 - **Quality Control:** Checked production parts and prototypes for defects, fitment issues, and accurate measurements against spec.
-- **Technical Documentation:** Logged test results, measurements, and revision notes so the team could track issues and design changes.
+- **Technical Documentation:** Logged test results, measurements, and revision notes so the design team could track issues and improve on designs within revisions.
 
 <br clear="right"/>
 
