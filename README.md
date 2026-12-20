@@ -57,7 +57,7 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
   </tr>
 </table>
 
-### Patio & Shed Construction
+### Additional Experience - Patio & Shed Construction
 *Built a backyard patio and storage shed from the ground up*
 <table>
   <tr>
