@@ -2,8 +2,8 @@
 
 ## Work Experiences
 <img align="right" width="280" src="assets/img/RealTruck.jpg" alt="RealTruck work experience">
-
 Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
+
 - **Quality Control:** Checked production parts and prototypes for defects, fitment issues, and accurate measurements against spec.
 - **Technical Documentation:** Logged test results, measurements, and revision notes so the design team could track issues and improve on designs within revisions.
 
@@ -13,7 +13,6 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
 
 ### Automated Gluing Workcell (Senior Capstone Proposal)
 *Proposing an automated workcell for an industry sponsor to replace a manual bonding step with a faster, more consistent process.*
-
 <table>
   <tr>
     <td width="45%" valign="top">
@@ -36,7 +35,6 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
 
 ### Catapult Construction
 *Worked with a 5-person team to design, build, and test a wooden catapult for an engineering course project.*
-
 <table>
   <tr>
     <td width="45%" valign="top">
@@ -52,7 +50,7 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
       Woodworking &amp; assembly, iterative prototyping, velocity &amp; force calculations, launch testing, technical documentation.</p>
     </td>
     <td width="55%" valign="top" align="center">
-      <img src="assets/img/2990.jpg" width="100%" alt="Catapult construction">
+      <img src="assets/img/2990.jpg" width="80%" alt="Catapult construction">
       <br><br>
       <iframe width="260" height="460" src="https://www.youtube.com/embed/2w1omDPWoAU" title="Catapult video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </td>
@@ -60,8 +58,7 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
 </table>
 
 ### Patio & Shed Construction
-*Built a backyard patio and storage shed from the ground up, working through uneven ground, imperfect lumber, and real-world tolerances.*
-
+*Built a backyard patio and storage shed from the ground up*
 <table>
   <tr>
     <td width="45%" valign="top">
@@ -77,11 +74,11 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
     </td>
     <td width="55%" valign="top" align="center">
       <p>
-        <img src="assets/img/Patio.jpg" width="100%" alt="Patio construction"><br>
+        <img src="assets/img/Patio.jpg" width="80%" alt="Patio construction"><br>
         <strong>Patio</strong>
       </p>
       <p>
-        <img src="assets/img/Shed1.jpg" width="100%" alt="Shed construction"><br>
+        <img src="assets/img/Shed1.jpg" width="80%" alt="Shed construction"><br>
         <strong>Shed</strong>
       </p>
     </td>
