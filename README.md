@@ -3,7 +3,7 @@
 ## Work Experiences
 <img align="right" width="280" src="assets/img/RealTruck.jpg" alt="RealTruck work experience">
 
-Engineering Technician @ RealTruck (August 2023 - July 2024)
+Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
 - **Quality Control:** Checked production parts and prototypes for defects, fitment issues, and accurate measurements against spec.
 - **Technical Documentation:** Logged test results, measurements, and revision notes so the team could track issues and design changes.
 
