@@ -103,11 +103,11 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
     </td>
     <td width="55%" valign="top" align="center">
       <p>
-        <img src="assets/img/harness.jpg" width="100%" alt="Custom soldered wiring harness"><br>
+        <img src="assets/img/Subwoofer.jpg" width="80%" alt="Custom soldered wiring harness"><br>
         <strong>Custom Wiring Harness</strong>
       </p>
       <p>
-        <img src="assets/img/lighting.jpg" width="100%" alt="Installed ambient lighting"><br>
+        <img src="assets/img/Wireharness1.jpg" width="80%" alt="Installed ambient lighting"><br>
         <strong>Ambient Lighting Setup</strong>
       </p>
     </td>
