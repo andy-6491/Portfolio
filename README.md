@@ -78,7 +78,7 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
         <strong>Patio</strong>
       </p>
       <p>
-        <img src="assets/img/Shed1.jpg" width="80%" alt="Shed construction"><br>
+        <img src="assets/img/Shed1.jpg" width="70%" alt="Shed construction"><br>
         <strong>Shed</strong>
       </p>
     </td>
