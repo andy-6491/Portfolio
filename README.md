@@ -85,7 +85,7 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
   </tr>
 </table>
 
-### Automotive Audio & Ambient Lighting Harnesses
+###  Additional Experience - Automotive Audio & Ambient Lighting Harnesses
 *Designed and soldered custom wiring harnesses to connect an aftermarket sound system and interior ambient lighting without cutting into the car's factory wiring.*
 <table>
   <tr>
