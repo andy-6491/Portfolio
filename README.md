@@ -35,23 +35,23 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
 </table>
 
 ### Catapult Construction
-*Engineering course project that required the design and testing of a functional catapult under constraints*
-
+*Worked with a 5-person team to design, build, and test a wooden catapult for an engineering course project.*
 <table>
   <tr>
     <td width="45%" valign="top">
       <p><strong>Objectives</strong><br>
-      Collaborated with a team of 5 to fabricate a wooden model, document the process, and optimize performance</p>
+      Build a stable wooden catapult within course constraints and dial in repeatable, accurate launches.</p>
       <p><strong>Outcomes & Contributions</strong></p>
       <ul>
-        <li>What you designed, built, or tested (e.g., frame assembly, launch arm, tension mechanism).</li>
-        <li>Final result (e.g., max range, repeatability, or adjustments you made during testing).</li>
+        <li>Built and assembled the wooden frame, reworking components across multiple iterations to fix stability issues.</li>
+        <li>Ran launch tests and used velocity and force calculations to tune launch angles and clean up inconsistent throws.</li>
+        <li>Kept a detailed engineering notebook tracking design iterations, failures, and test adjustments.</li>
       </ul>
       <p><strong>Technical Details & Skills</strong><br>
-      Tools, materials, CAD, or calculations you used (e.g., projectile motion, woodworking, prototyping).</p>
+      Woodworking &amp; assembly, iterative prototyping, velocity &amp; force calculations, launch testing, technical documentation.</p>
     </td>
     <td width="55%" valign="top" align="center">
-      <img src="assets/img/2990.jpg" width="80%" alt="Catapult construction">
+      <img src="assets/img/catapult.jpg" width="100%" alt="Catapult construction">
       <br><br>
       <iframe width="260" height="460" src="https://www.youtube.com/embed/2w1omDPWoAU" title="Catapult video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </td>
