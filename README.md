@@ -1,5 +1,8 @@
 # Mechanical Engineering Portfolio
 
+**Andy Tran** | Mechanical Engineering Student  
+[Email](Andyschool6491@gmail.com) • [LinkedIn](https://www.linkedin.com/in/andy-tran6491) • 678-467-2830
+
 ## Work Experiences
 <img align="right" width="280" src="assets/img/RealTruck.jpg" alt="RealTruck work experience">
 Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
