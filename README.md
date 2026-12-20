@@ -50,7 +50,7 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
       Woodworking &amp; assembly, iterative prototyping, velocity &amp; force calculations, launch testing, technical documentation.</p>
     </td>
     <td width="55%" valign="top" align="center">
-      <img src="assets/img/2990.jpg" width="80%" alt="Catapult construction">
+      <img src="assets/img/2990.jpg" width="60%" alt="Catapult construction">
       <br><br>
       <iframe width="260" height="460" src="https://www.youtube.com/embed/2w1omDPWoAU" title="Catapult video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </td>
@@ -74,11 +74,11 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
     </td>
     <td width="55%" valign="top" align="center">
       <p>
-        <img src="assets/img/Patio.jpg" width="80%" alt="Patio construction"><br>
+        <img src="assets/img/Patio.jpg" width="60%" alt="Patio construction"><br>
         <strong>Patio</strong>
       </p>
       <p>
-        <img src="assets/img/Shed1.jpg" width="70%" alt="Shed construction"><br>
+        <img src="assets/img/Shed1.jpg" width="60%" alt="Shed construction"><br>
         <strong>Shed</strong>
       </p>
     </td>
@@ -103,11 +103,11 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
     </td>
     <td width="55%" valign="top" align="center">
       <p>
-        <img src="assets/img/Subwoofer.jpg" width="80%" alt="Custom soldered wiring harness"><br>
+        <img src="assets/img/Subwoofer.jpg" width="60%" alt="Custom soldered wiring harness"><br>
         <strong>Custom Wiring Harness</strong>
       </p>
       <p>
-        <img src="assets/img/Wireharness1.jpg" width="80%" alt="Installed ambient lighting"><br>
+        <img src="assets/img/Wireharness1.jpg" width="60%" alt="Installed ambient lighting"><br>
         <strong>Ambient Lighting Setup</strong>
       </p>
     </td>
