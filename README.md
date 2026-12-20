@@ -84,3 +84,32 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
     </td>
   </tr>
 </table>
+
+### Automotive Audio & Ambient Lighting Harnesses
+*Designed and soldered custom wiring harnesses to connect an aftermarket sound system and interior ambient lighting without cutting into the car's factory wiring.*
+<table>
+  <tr>
+    <td width="45%" valign="top">
+      <p><strong>Objectives</strong><br>
+      Wire an aftermarket sound system and multi-zone ambient lighting cleanly into a vehicle while keeping the factory wiring untouched and easy to service.</p>
+      <p><strong>Outcomes & Contributions</strong></p>
+      <ul>
+        <li>Built and soldered custom plug-and-play wiring harnesses to connect the aftermarket sound system directly to the factory connectors.</li>
+        <li>Made multiple custom harnesses to route power and ground cleanly for interior ambient lighting across the cabin.</li>
+        <li>Verified pinouts, insulated joints with heat shrink, and tested connections for continuity and shorts before routing everything behind the trim panels.</li>
+      </ul>
+      <p><strong>Technical Details & Skills</strong><br>
+      Custom wire harnessing, soldering &amp; heat-shrinking, 12V DC automotive electrical systems, wiring diagrams, continuity testing.</p>
+    </td>
+    <td width="55%" valign="top" align="center">
+      <p>
+        <img src="assets/img/harness.jpg" width="100%" alt="Custom soldered wiring harness"><br>
+        <strong>Custom Wiring Harness</strong>
+      </p>
+      <p>
+        <img src="assets/img/lighting.jpg" width="100%" alt="Installed ambient lighting"><br>
+        <strong>Ambient Lighting Setup</strong>
+      </p>
+    </td>
+  </tr>
+</table>
