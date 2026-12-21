@@ -69,7 +69,7 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
       Construct a rigid, square, and weather-tight storage shed.</p>
       <p><strong>Outcomes & Contributions</strong></p>
       <ul>
-        <li>Laid out dimensions, mapped the framing, and compiled the lumber and hardware list before making cuts.</li>
+        <li>Laid out dimensions, mapped the framing, and created the lumber and hardware list before making cuts.</li>
         <li>Leveled and compacted the ground for drainage, then cut and framed the floor, walls, and roof so panels, trim, and doors lined up cleanly.</li>
       </ul>
       <p><strong>Technical Details & Skills</strong><br>
