@@ -94,7 +94,7 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
   <tr>
     <td width="45%" valign="top">
       <p><strong>Objectives</strong><br>
-      Wire an aftermarket sound system and multi-zone ambient lighting cleanly into a vehicle while keeping the factory wiring untouched and easy to service.</p>
+      Wire an aftermarket sound system and multi-zone ambient lighting cleanly into a vehicle while keeping the factory wiring untouched.</p>
       <p><strong>Outcomes & Contributions</strong></p>
       <ul>
         <li>Built and soldered custom plug-and-play wiring harnesses to connect the aftermarket sound system directly to the factory connectors.</li>
