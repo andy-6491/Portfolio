@@ -24,7 +24,7 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
       <p><strong>Outcomes & Contributions</strong></p>
       <ul>
         <li>Compared adhesive dispensing, curing, and part-handling setups across cycle time, footprint, reliability, and cost.</li>
-        <li>Modeled the 3D workcell layout and simulated process flow to check spacing, verify throughput, and catch bottlenecks early.</li>
+        <li>Mapped out a preliminary station footprint and simulated process flow in Autodesk FlexSim to check spacing, verify throughput, and catch bottlenecks early.</li>
       </ul>
       <p><strong>Technical Details & Skills</strong><br>
       Autodesk Inventor (3D CAD layout), Autodesk FlexSim (process simulation), system trade-off analysis.</p>
