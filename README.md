@@ -46,7 +46,7 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
       <p><strong>Outcomes & Contributions</strong></p>
       <ul>
         <li>Built and assembled the wooden frame, reworking components across multiple iterations to fix stability issues.</li>
-        <li>Ran launch tests and used velocity and force calculations to tune launch angles and clean up inconsistent throws.</li>
+        <li>Ran launch tests and used velocity and force calculations to tune launch angles and clean up inconsistent launches.</li>
         <li>Kept a detailed engineering notebook tracking design iterations, failures, and test adjustments.</li>
       </ul>
       <p><strong>Technical Details & Skills</strong><br>
