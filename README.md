@@ -73,7 +73,7 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
         <li>Leveled and compacted the ground for drainage, then cut and framed the floor, walls, and roof so panels, trim, and doors lined up cleanly.</li>
       </ul>
       <p><strong>Technical Details & Skills</strong><br>
-      Structural framing, site grading & leveling, power tools, layout & real-world tolerances.</p>
+      Structural framing, site grading & leveling, usage of power tools, layout & real-world tolerances.</p>
     </td>
     <td width="55%" valign="top" align="center">
       <p>
