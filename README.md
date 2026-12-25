@@ -18,7 +18,7 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
 *Proposing an automated gluing system for an industry sponsor to replace the manual gluing with a faster, more consistent process.*
 <table>
   <tr>
-    <td width="45%" valign="top">
+    <td width="100%" valign="top">
       <p><strong>Objectives</strong><br>
       Replace a manual adhesive application process with a repeatable automated setup that reduces mess and improves cycle time.</p>
       <p><strong>Outcomes & Contributions</strong></p>
@@ -28,10 +28,6 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
       </ul>
       <p><strong>Technical Details & Skills</strong><br>
       Autodesk Inventor (3D CAD layout), Autodesk FlexSim (process simulation), system trade-off analysis.</p>
-    </td>
-    <td width="55%" valign="top" align="center">
-      <!-- Swap this line for an <img> tag once you confirm what is NDA-safe to show -->
-      <p><em>Visuals omitted pending sponsor NDA clearance.</em></p>
     </td>
   </tr>
 </table>
