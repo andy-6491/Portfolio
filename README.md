@@ -116,3 +116,41 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
     </td>
   </tr>
 </table>
+
+## Leadership
+
+### Eagle Scout Project — Boy Scouts of America
+*Planned and led a community construction project from initial scoping and material lists through on-site execution.*
+<table>
+  <tr>
+    <td width="45%" valign="top">
+      <p><strong>Objectives</strong><br>
+      Coordinate materials, schedules, and a team of younger scouts to deliver a community wooden bench build on schedule.</p>
+      <p><strong>Outcomes &amp; Contributions</strong></p>
+      <ul>
+        <li>Executed end-to-end project planning, material procurement (BOM), and resource allocation ahead of build days.</li>
+        <li>Led on-site execution and delegated tasks across a youth team to keep milestones on track.</li>
+      </ul>
+      <p><strong>Technical Details &amp; Skills</strong><br>
+      Project planning, BOM &amp; material sourcing, resource allocation, team leadership, on-site coordination.</p>
+    </td>
+    <td width="55%" valign="top" align="center">
+      <!-- Swap in a photo once you add it to assets/img/: -->
+      <!-- <img src="assets/img/EagleProject.jpg" width="60%" alt="Eagle Scout community bench project"> -->
+      <p><em>Add a photo of the finished build in <code>assets/img/</code> if available.</em></p>
+    </td>
+  </tr>
+</table>
+
+### NYLT Leadership Camp Staff — Boy Scouts of America
+*Mentored youth participants and coordinated daily training schedules and logistics alongside fellow staff.*
+<table>
+  <tr>
+    <td width="100%" valign="top">
+      <ul>
+        <li>Facilitated week-long leadership and team-building training modules while directing cross-functional staff coordination, milestone tracking, resource allocation, and workflow optimization to keep program deliverables on schedule.</li>
+      </ul>
+      <p><strong>Skills:</strong> Cross-functional coordination, milestone tracking, resource allocation, facilitation, communication.</p>
+    </td>
+  </tr>
+</table>
