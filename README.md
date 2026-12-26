@@ -134,7 +134,6 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
       <!-- Swap in a photo once you add it to assets/img/: -->
       <!-- <img src="assets/img/EagleProject.jpg" width="60%" alt="Eagle Scout community bench project"> -->
        <img src="assets/img/Eagle Scout Project.jpg" width="60%" alt="Community Wooden Bench and Prayer box"><br>
-      </p>
     </td>
   </tr>
 </table>
