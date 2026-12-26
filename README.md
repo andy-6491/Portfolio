@@ -1,6 +1,6 @@
 # Engineering Portfolio
 
-**Andy Tran** | Mechanical Engineering Student  
+Mechanical Engineering Student  
 [Email](Andyschool6491@gmail.com) • [LinkedIn](https://www.linkedin.com/in/andy-tran6491) 
 
 ## Work Experiences
