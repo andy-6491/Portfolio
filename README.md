@@ -131,9 +131,10 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
       Project planning, BOM &amp; material sourcing, resource allocation, team leadership, on-site coordination.</p>
     </td>
     <td width="55%" valign="top" align="center">
-      <!-- Swap in a photo once you add it to assets/img/: -->
-      <!-- <img src="assets/img/EagleProject.jpg" width="60%" alt="Eagle Scout community bench project"> -->
-       <img src="assets/img/Eagle Scout Project.jpg" width="60%" alt="Community Wooden Bench and Prayer box"><br>
+      <p>
+        <img src="assets/img/Eagle Scout Project.jpg" width="60%" alt="Community Prayer Box and Bench"><br>
+        <strong>Community Prayer Box and Bench</strong>
+      </p>
     </td>
   </tr>
 </table>
