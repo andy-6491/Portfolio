@@ -121,7 +121,7 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
   <tr>
     <td width="45%" valign="top">
       <p><strong>Objectives</strong><br>
-      Coordinate materials, schedules, and a team of younger scouts to deliver a community wooden bench build on schedule.</p>
+      Coordinate materials, schedules, and a team of younger scouts to deliver a community wooden bench and prayer box on schedule.</p>
       <p><strong>Outcomes &amp; Contributions</strong></p>
       <ul>
         <li>Executed end-to-end project planning, material procurement (BOM), and resource allocation ahead of build days.</li>
@@ -133,7 +133,8 @@ Engineering Technician Intern @ RealTruck (August 2023 - July 2024)
     <td width="55%" valign="top" align="center">
       <!-- Swap in a photo once you add it to assets/img/: -->
       <!-- <img src="assets/img/EagleProject.jpg" width="60%" alt="Eagle Scout community bench project"> -->
-      <p><em>Add a photo of the finished build in <code>assets/img/</code> if available.</em></p>
+       <img src="assets/img/Eagle Scout Project.jpg" width="60%" alt="Community Wooden Bench and Prayer box"><br>
+      </p>
     </td>
   </tr>
 </table>
